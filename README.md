@@ -1,4 +1,8 @@
 ## Hi there 👋
+i am learning Kotlin and Jetpack Compose 
+fun fact: 1m 12 and have been coding for 3 years check out my counter on rylant.w3spaces.com
+my email is rylanwa@duck.com
+if you need a side project thats medium sized send the idea over at rylantaylor.neocities.org
 
 <!--
 **RylanWA/RylanWA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
