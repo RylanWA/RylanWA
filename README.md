@@ -1,6 +1,6 @@
 ## Hi there 👋
-I am learning Kotlin and Jetpack Compose 
-fun fact: 1m 12 and have been coding for 3 years check out my website at rylanwa.github.io
+I am learning Kotlin and Jetpack Compose.
+Fun fact: 1m 12 and have been coding for 3 years check out my website at rylanwa.github.io
 my email is rylanwa@duck.com
 
 
